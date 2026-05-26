@@ -1,0 +1,7 @@
+export { Header } from './Header'
+export { Hero } from './Hero'
+export { Portfolio } from './Portfolio'
+export { Services } from './Services'
+export { About } from './About'
+export { Contact } from './Contact'
+export { VideoCard } from './VideoCard'

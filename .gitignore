@@ -1,0 +1,6 @@
+.env
+.env.local
+/email-templates
+/node_modules
+/.next
+/.claude
